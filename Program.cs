@@ -49,7 +49,11 @@ namespace Lab3Calculator
             Console.Write("Введите значение для A: ");
             a = Convert.ToDouble(Console.ReadLine());
         }
-        static void OperationPlus() { }
+        static void OperationPlus()
+        {
+            double result = a + b;
+            Console.WriteLine($"Результат: {a} + {b} = {result}");
+        }
         static void OperationMinus() { }
         static void OperationMultiply() { }
         static void OperationDivide() { }
