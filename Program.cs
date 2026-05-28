@@ -64,6 +64,17 @@ namespace Lab3Calculator
             double result = a * b;
             Console.WriteLine($"Результат: {a} * {b} = {result}");
         }
-        static void OperationDivide() { }
+        static void OperationDivide()
+        {
+            if (b == 0)
+            {
+                Console.WriteLine("Ошибка: Деление на ноль невозможно!");
+            }
+            else
+            {
+                double result = a / b;
+                Console.WriteLine($"Результат: {a} / {b} = {result}");
+            }
+        }
     }
 }
