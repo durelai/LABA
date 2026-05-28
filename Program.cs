@@ -54,7 +54,11 @@ namespace Lab3Calculator
             double result = a + b;
             Console.WriteLine($"Результат: {a} + {b} = {result}");
         }
-        static void OperationMinus() { }
+        static void OperationMinus()
+        {
+            double result = a - b;
+            Console.WriteLine($"Результат: {a} - {b} = {result}");
+        }
         static void OperationMultiply() { }
         static void OperationDivide() { }
     }
